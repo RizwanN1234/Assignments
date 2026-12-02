@@ -1,0 +1,158 @@
+.page-container {
+  padding: 30px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Home */
+.home-hero {
+  text-align: center;
+  padding: 100px 30px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.home-hero h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #e85d04;
+}
+
+.home-hero p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #e85d04;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background-color: #c04a00;
+}
+
+/* Search form */
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-btn {
+  padding: 12px 28px;
+  background-color: #e85d04;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Recipe Grid */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Messages */
+.error-msg {
+  color: #d00;
+  background: #ffe5e5;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.no-results {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+  font-size: 16px;
+}
+
+/* Recipe Detail */
+.detail-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.back-link {
+  color: #e85d04;
+  font-weight: 500;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.detail-header {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.detail-img {
+  width: 350px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.detail-header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.detail-meta {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.fav-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #f0f0f0;
+  color: #333;
+  font-weight: 500;
+}
+
+.fav-btn.active {
+  background: #ffd60a;
+  font-weight: bold;
+}
+
+.detail-section {
+  margin-top: 30px;
+}
+
+.detail-section h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #e85d04;
+}
+
+.ingredients-list {
+  padding-left: 20px;
+  line-height: 2;
+}
